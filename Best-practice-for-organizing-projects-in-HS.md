@@ -3,9 +3,12 @@ Therefore we suggest that it be obtained by using the following structure
 
 
 ### HubSpot File Structure
-```
+```console
 .. Hubspot::
 .
+├── Custom
+├── Marketplace
+...
 ├──[Project Name ( Website, Landing Page...)]
     └── Modules
     │   └──_components.html
