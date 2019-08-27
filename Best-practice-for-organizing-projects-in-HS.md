@@ -11,8 +11,6 @@ Therefore we suggest that it be obtained by using the following structure
 ...
 ├──[Project Name ( Website, Landing Page...)]
     └── Modules
-    │   └──_components.html
-    │   └──_icons.html
     │   └── [ Module Name].html
     ├── Templates
     │   └── [Project Name] - [Template Name]
