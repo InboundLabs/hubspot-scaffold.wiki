@@ -16,6 +16,11 @@ Therefore we suggest that it be obtained by using the following structure
     │   └── [Project Name] - [Template Name]
     ├── Partials
     |   └── [ Partial Name].html
+    ├── System Pages
+    |   ├── Error Pages
+    |   ├── Password Pages
+    |   ├── Search Results Pages
+    |   └── Subscription Pages
     ├── Assets
         ├── [Project Name] - General.css
         └── [Project Name] - General.js
